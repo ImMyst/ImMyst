@@ -4,7 +4,7 @@
 
 - 👨‍💻 I'm working for a french company, [Yeap][yeap]
 - 🕸 Working with [React][react], [TypeScript][typescript], [Tailwind][tailwind] and more
-- 📚 Currently learning and exploring [Effect][effect], [AdonisJS][adonisjs] and [Tanstack Start][tanstack-start] and more
+- 📚 Currently learning and exploring [Effect][effect], [Tanstack Start][tanstack-start] and more
 
 You may notice a repeating pattern in my projects; I hope it will make sense later on 😉
 
