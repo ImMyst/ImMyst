@@ -2,7 +2,7 @@
 
 ## I'm a 🇫🇷 front-end web developer !
 
-- 👨‍💻 I'm working for a french startup, [Yeap][yeap]
+- 👨‍💻 I'm working for a french company, [Yeap][yeap]
 - 🕸 Working with [React][react], [TypeScript][typescript], [Tailwind][tailwind] and more
 - 📚 Currently learning and exploring [Effect][effect], [AdonisJS][adonisjs] and [Tanstack Start][tanstack-start] and more
 
