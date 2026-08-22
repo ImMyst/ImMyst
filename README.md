@@ -34,7 +34,7 @@ You may notice a repeating pattern in my projects; I hope it will make sense lat
     <img align="left" alt="Tanstack logo" src="./img/tanstack-logo-dark.svg" width="28" />
   </picture>
   <img align="left" src="./img/adonisjs-logo.svg" alt="adonisjs" width="36" />
-  <img align="left" src="./img/tailwindcss-logo.svg" alt="tailwind" width="36" height="36" />
+  <img align="left" src="./img/tailwindcss-logo.svg" alt="tailwind" width="36" height="32" />
 </div>
 
 [yeap]: https://yeap.ai
