@@ -20,7 +20,7 @@ You may notice a repeating pattern in my projects; I hope it will make sense lat
 ### Languages and Tools :
 
 <div>
-  <img align="left" src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="typescriptlang" width="36" />
+  <img align="left" src="./img/typescript-logo.svg" alt="typescriptlang" width="36" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./img/react-logo-light.svg" width="36" />
     <img align="left" alt="React logo" src="./img/react-logo-dark.svg" width="36" />
@@ -33,8 +33,8 @@ You may notice a repeating pattern in my projects; I hope it will make sense lat
     <source media="(prefers-color-scheme: dark)" srcset="./img/tanstack-logo-light.svg" width="28" />
     <img align="left" alt="Tanstack logo" src="./img/tanstack-logo-dark.svg" width="28" />
   </picture>
-  <img align="left" src="https://cdn.worldvectorlogo.com/logos/adonisjs.svg" alt="adonisjs" width="36" />
-  <img align="left" src="https://cdn.worldvectorlogo.com/logos/tailwind-css-2.svg" alt="tailwind" width="36" height="36" />
+  <img align="left" src="./img/adonisjs-logo.svg" alt="adonisjs" width="36" />
+  <img align="left" src="./img/tailwindcss-logo.svg" alt="tailwind" width="36" height="36" />
 </div>
 
 [yeap]: https://yeap.ai
